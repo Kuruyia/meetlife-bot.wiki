@@ -6,4 +6,4 @@ This wiki serves to describe the different commands of this bot.
 * "**\<arg\>**" means the argument is mandatory.
 * "**[arg]**" means the argument is optional.
 * "**[a/b/c]**" means you have to choose between "a", "b" or "c".
-* "**[a: string/b: number]**" means you can either enter a string or a number and that it will behave differently
+* "**[a: string/b: number]**" means you can either enter a string or a number and that it will behave differently.

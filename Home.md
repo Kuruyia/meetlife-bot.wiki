@@ -1,4 +1,5 @@
-This wiki serves to describe the different commands of this bot.
+This wiki serves to describe the different commands of this bot.  
+Commands described here does **NOT** include the prefix that needs to be put before the command.
 
 ## Stuff to know
 * Each argument in a command is separated by a space. However, putting double-quotes between a text with spaces will make it count as one argument. Ex: `Argument "Second argument"` - There are two arguments: **Argument** and **Second argument**.
